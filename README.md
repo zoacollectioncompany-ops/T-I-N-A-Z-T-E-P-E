@@ -14,7 +14,7 @@
 | Bilgi | Değer |
 | --- | --- |
 | Telefon / WhatsApp | 0532 437 8464 |
-| Adres | Tınaztepe Otomotiv, Beyazevler, 372 Sokak No:2/A, 35410 Gaziemir/İzmir |
+| Adres | Tınaztepe Otomotiv, Otokent, Zemin Kat No: 106, Buca/İzmir |
 | Stoktaki araçlar | https://tinaztepe.sahibinden.com/ |
 | Instagram | https://www.instagram.com/tinaztepeotomotiv/ |
 | Facebook | https://www.facebook.com/tinaztepeotomotiv |
@@ -24,7 +24,7 @@
 `index.html` dosyasını bir metin editörüyle açın ve "Bul ve değiştir" ile şunları güncelleyin:
 
 - **Telefon numarası:** `905324378464` (WhatsApp ve arama bağlantıları), `+905324378464` (arama) ve `0532 437 8464` (ekranda görünen metin).
-- **Adres:** `Tınaztepe Otomotiv, Beyazevler, 372 Sokak No:2/A, 35410 Gaziemir/İzmir, Türkiye` metni ve harita bağlantılarındaki kodlanmış hali (`T%C4%B1naztepe%20Otomotiv...`). Harita bağlantısını en kolay şekilde Google Haritalar'da yeni adresi aratıp Paylaş bölümündeki bağlantıyla değiştirebilirsiniz.
+- **Adres:** `Tınaztepe Otomotiv, Otokent, Zemin Kat No: 106, Buca/İzmir, Türkiye` metni ve harita bağlantılarındaki kodlanmış hali (`Otokent%2C%20Buca...`). Harita bağlantısını en kolay şekilde Google Haritalar'da yeni adresi aratıp Paylaş bölümündeki bağlantıyla değiştirebilirsiniz.
 - **Linkler:** `tinaztepe.sahibinden.com`, `instagram.com/tinaztepeotomotiv` ve `facebook.com/tinaztepeotomotiv` ifadelerini arayın.
 - **Açılış fotoğrafı:** Fotoğraf dosyanın içine gömülüdür. Değiştirmek için `<img class="bg" src="...">` satırındaki `src` değerini kendi dosyanızla (örneğin `img/kapak.jpg`) değiştirin ve görseli `index.html` ile aynı klasöre koyun.
 
@@ -42,4 +42,3 @@ Kendi alan adınızı bağlamak için aynı sayfadaki **Custom domain** alanın�
 
 - Konum alanındaki harita bir çizimdir; tıklayınca Google Haritalar'da adres aranır. Canlı harita isterseniz Google Haritalar'da galeriyi bulup **Paylaş > Harita yerleştir** kodundaki `src` adresini bir `<iframe>` içinde kullanabilirsiniz.
 - Yazı tipi (Jost) Google Fonts'tan yüklenir; internet yoksa sistem yazı tipine geçer.
-- Instagram biyografisinde görünen adres (Buca) ile sitedeki adres (Gaziemir) farklıdır. Güncel olanı her iki yerde de aynı yapmanız önerilir.
